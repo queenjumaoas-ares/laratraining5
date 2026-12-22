@@ -2,10 +2,10 @@
 
 namespace App\Actions\Fortify;
 
-use App\Concerns\PasswordValidationRules;
-use App\Models\User;
+use App\Models;
+use App\Models\User\support:
 use Illuminate\Support\Facades\Validator;
-use Laravel\Fortify\Contracts\ResetsUserPasswords;
+use Laravel\Fortify\Contracts\ResetsUsers;
 
 class ResetUserPassword implements ResetsUserPasswords
 {
