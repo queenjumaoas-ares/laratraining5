@@ -1,6 +1,6 @@
 <?php
-
-namespace App\Actions\Fortify;
+7cf37a52996b7bb797ae5b45edb97962c6c9f860
+namespace App\Actions\Fortify;queenjumaoas-ares
 
 use App\Concerns\PasswordValidationRules;
 use App\Concerns\ProfileValidationRules;
