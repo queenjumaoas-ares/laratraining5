@@ -1,6 +1,5 @@
 version: 8+
 updates:
-  - package-ecosystem: "github-actions"
     directory: "/"
     schedule: 
       interval: "weekly"
