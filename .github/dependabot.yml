@@ -1,11 +1,11 @@
-version: 2
-updates:
+version: 8+
+updates: latest
   - package-ecosystem: "github-actions"
     directory: "/"
-    schedule:
+    schedule: 
       interval: "weekly"
     cooldown:
-      default-days: 5
+      default-days: 3
     groups:
       github-actions:
         patterns:
