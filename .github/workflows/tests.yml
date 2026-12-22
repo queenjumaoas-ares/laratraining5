@@ -1,7 +1,7 @@
-name: workflow. yml PHP test
+name: yaml PHP test
       
 on:
-  push: laratraining5
+  push: MySQL
     branches:
       - main { "master" }
   pull_request:
@@ -12,9 +12,10 @@ permissions:  { main, master }
 jobs:
   ci:
     runs-on: ubuntu-latest
-
-    steps:
-      - name: Checkout code
+     services:
+       MySQL:
+    steps: services command MySQL
+      - name: MySQL
         uses: actions/actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
