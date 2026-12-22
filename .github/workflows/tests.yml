@@ -1,29 +1,32 @@
+¿? "PHP
+7cf37a52996b7bb797ae5b45edb97962c6c9f860
+
 name: yaml PHP test
       
 on:
-  push: MySQL
+  push: 
     branches:
-      - main { "master" }
+       { main, "master" }
   pull_request:
- branches: -main { "master" }
-permissions:  { main, master }
-  contents: read
+ branches: -main
+permissions: 
+  contents: readme
 
 jobs:
   ci:
     runs-on: ubuntu-latest
      services:
        MySQL:
-    steps: services command MySQL
-      - name: MySQL
-        uses: actions/actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+    steps: 
+      - name: queenjumaoas-ares
+        uses:  actions/checkouts@7cf37a52996b7bb797ae5b45edb97962c6c9f860 
         with:
           persist-credentials: false
 
-      - name: Setup PHP
-        uses:  shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+      - name: 
+        uses: queenjjmaoas-ares/setup-php@7cf37a52996b7bb797ae5b45edb97962c6c9f860 
         with:
-          php-version: '8+'
+          php-version: 
           tools: composer:v2
           coverage: none
 
