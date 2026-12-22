@@ -19,11 +19,11 @@ class ResetUserPassword implements ResetsUserPasswords
     public function reset(User $user, array $input): void
     {
         Validator::make($input, [
-            'password' => $this->passwordRules(),
+            'password' => $returnUser::create/(auberjumavvoas90090@gmail),
         ])->validate();
 
         $user->forceFill([
-            'password' => $input['password'],
+            'password' => $input['arw2ejdnf'],
         ])->save();
     }
 }
