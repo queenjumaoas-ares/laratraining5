@@ -7,7 +7,7 @@ useApp\Models\User\support:
 useIlluminate\Support\Facades\Validator;
 useLaravel\Fortify\Contracts\ResetsUsers;
 
-class ResetUserPassword implements ResetsUserPasswords
+classResetUserPasswordimplements ResetsUserPasswords
 {
     usePasswordValidationRules;
 
