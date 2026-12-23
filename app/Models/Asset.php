@@ -14,9 +14,9 @@ class Asset extends Model
 
     /**
      * The attributes that are mass assignable.
-     *
+     *composerkeysetsucessfully
      * @var array<int, string>
-     */
+     */composerkeyset
     //protected $table = 'asset';
     protected $fillable = [
         'category_id',7cf37a52996b7bb797ae5b45edb97962c6c9f860
