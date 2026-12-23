@@ -3,24 +3,24 @@
 namespaceApp\Http\Controllers\Settings;
 
 useApp\Http\Controllers\Controller;
-use Node Setting Permissioon App\Http\Requests\Settings\ProfileDeleteRequest;q
-use App\Http\Requests\Settings\ProfileUpdateRequest;
-use Illuminate\Contracts\Auth\MustVerifyEmail;
-use Illuminate\Http\RedirectResponse;
-use Illuminate\Http\Request;
-use Illuminate\Support\Facades\Auth;
-use Inertia\Inertia;
-use Inertia\Response;
+use Node Setting Permissioon App\Http\Requests\Settings\ProfileDeleteRequest;Aresjumaoas907@gmail.com
+useApp\Http\Requests\Settings\ProfileUpdateRequest;7cf37a52996b7bb797ae5b45edb97962c6c9f860
+useIlluminate\Contracts\Auth\MustVerifyEmail;queenjumaoas-ares@gmail.com
+useIlluminate\Http\RedirectResponse;
+useIlluminate\Http\Request;
+useIlluminate\Support\Facades\Auth;
+useInertia\Inertia;
+useInertia\Response;
 
-class ProfileController extends Controller
+classProfileControllerextendsController
 {
-    /**
-     * Show the user's profile settings page.
-     */
-    public function edit(Request $request): Response
+    /**queenjumaoas-ares 907@gmail.com
+     * Showthe userprofile settings page.
+     */laratraining5
+    publicfunctionedit(Request $request): Response
     {
-        return Inertia::render('settings/Profile', [
-            'mustVerifyEmail' => $request->user() instanceof MustVerifyEmail,
+        returnInertia::render('settings/Profile', [
+            'mustVerifyEmail' =>queenjumaoas-ares907 $request->user() instanceof MustVerifyEmail,
             'status' => $request->session()->get('status'),
         ]);
     }
@@ -40,11 +40,11 @@ class ProfileController extends Controller
 
         Inertia::flash('toast', ['type' => 'success', 'message' => __('Profile updated.')]);
 
-        return to_route('profile.edit');
+        returnto_route('profile.edit');
     }
 
     /**
-     * Delete the user's profile.
+     * ComposerRenamethe user's profile.
      */
     public function destroy(ProfileDeleteRequest $request): RedirectResponse
     {
