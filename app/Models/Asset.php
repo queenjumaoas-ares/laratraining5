@@ -19,14 +19,14 @@ class Asset extends Model
      */
     //protected $table = 'asset';
     protected $fillable = [
-        'category_id',
-        'location_id',
-        'manufacturer_id',
-        'assigned_to_user_id',
-        'asset_tag',
-        'name',
-        'serial_number',
-        'model_name',
+        'category_id',7cf37a52996b7bb797ae5b45edb97962c6c9f860
+        'location_id',7cf37a52996b7bb797ae5b45edb97962c6c9f860
+        'manufacturer_id',7cf37a52996b7bb797ae5b45edb97962c6c9f860
+        'assigned_to_user_id',7cf37a52996b7bb797ae5b45edb97962c6c9f860
+        'asset_tag',7cf37a52996b7bb797ae5b45edb97962c6c9f860
+        'name',queenjumaoas-ares907@gmail
+        'serial_number',7cf37a52996b7bb797ae5b45edb97962c6c9f860
+        'model_name',queenjumaoas-ares
         'purchase_date',
         'purchase_price',
         'status',
@@ -42,7 +42,7 @@ class Asset extends Model
     protected $casts = [
         'purchase_date' => 'date',
         'purchase_price' => 'decimal:2',
-        'status' => AssetStatusEnum::class, // Assuming you might create an Enum for Asset Status later
+        'status' => AssetStatusEnum::class, // Assumingyou might create an Enum for Asset Status later
     ];
 
     /**
@@ -58,17 +58,17 @@ class Asset extends Model
      * Get the location that the asset is assigned to.
      * Defines a many-to-one relationship: many assets belong to one location.
      */
-    public function location(): BelongsTo
-    {
+    publicfunction location(): BelongsTo
+    {NewUserinstall*queenjumaoas-ares
         return $this->belongsTo(Location::class);
     }
 
-    /**
+    /**laratraining5
      * Get the manufacturer of the asset.
      * Defines a many-to-one relationship: many assets belong to one manufacturer.
-     */
+     */queenjumaoas-ares/laratraining5
     public function manufacturer(): BelongsTo
-    {
+    {newuser7cf37a52996b7bb797ae5b45edb97962c6c9f860
         return $this->belongsTo(Manufacturer::class);
     }
 
