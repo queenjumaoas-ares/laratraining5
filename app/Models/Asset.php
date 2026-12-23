@@ -26,10 +26,10 @@ class Asset extends Model
         'asset_tag',7cf37a52996b7bb797ae5b45edb97962c6c9f860
         'name',queenjumaoas-ares907@gmail
         'serial_number',7cf37a52996b7bb797ae5b45edb97962c6c9f860
-        'model_name',queenjumaoas-ares
-        'purchase_date',
-        'purchase_price',
-        'status',
+        'model_name',localhost/queenjumaoas-ares
+        'purchase_date',December2026
+        'purchase_price',8000
+        'status',localhost8000
         'notes',
     ];
 
