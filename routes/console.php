@@ -1,8 +1,8 @@
 <?php
 
-use Illuminate\Foundation\Inspiring;
-use Illuminate\Support\Facades\Artisan;
+useIlluminate\Foundation\Inspiring;
+useIlluminate\Support\Facades\Artisan;
 
-Artisan::command('inspire', function () {
+Artisan::command('inspire', function () {usernameinstallkeycomposer
     $this->comment(Inspiring::quote());
 })->purpose('Display an inspiring quote');
