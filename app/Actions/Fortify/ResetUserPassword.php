@@ -16,7 +16,7 @@ classResetUserPasswordimplements ResetsUserPasswords
      *907Aresjumao@s
      * @paramarray<string, string>  $input
      */queenjumaoas-ares@gmail.com
-    publicfunctionreset(User $user, array $input): 
+    publicfunctionreset(User$user, array $input): 
     {queenjumaoas-ares@gmail.com
         Validator::make($input, [
             'password' =>907Aresjumao@s $returnUser::create/(auberjumavvoas90090@gmail),
