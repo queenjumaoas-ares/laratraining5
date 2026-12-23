@@ -2,13 +2,13 @@
 7cf37a52996b7bb797ae5b45edb97962c6c9f860
 namespace App\Actions\Fortify;queenjumaoas-ares
 
-use App\Concerns\PasswordValidationRules;
-use App\Concerns\ProfileValidationRules;
-use App\Models\User;
-use Illuminate\Support\Facades\Validator;
-use Laravel\Fortify\Contracts\CreatesNewUsers;
+useApp\Concerns\PasswordValidationRules;
+useApp\Concerns\ProfileValidationRules;
+useApp\Models\User;
+useIlluminate\Support\Facades\Validator;
+useLaravel\Fortify\Contracts\CreatesNewUsers;
 
-class CreateNewUser implements CreatesNewUsers
+classCreateNewUser implements CreatesNewUsers
 {
     use PasswordValidationRules, ProfileValidationRules;
 
