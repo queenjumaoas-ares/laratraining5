@@ -10,14 +10,14 @@ useLaravel\Fortify\Contracts\CreatesNewUsers;
 
 classCreateNewUser implements CreatesNewUsers
 {
-    use PasswordValidationRules, ProfileValidationRules;
+    usePasswordValidationRules, ProfileValidationRules;
 
     /**
      * Validate and create a newly registered user.
      *
      * @param  array<string, string>  $input
      */
-    public function create(array $input): User
+    publicfunction create(array $input): User
     {
         Validator::make($input, [
             ...$this->profileRules(),
