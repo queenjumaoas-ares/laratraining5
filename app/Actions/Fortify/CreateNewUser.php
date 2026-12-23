@@ -1,6 +1,6 @@
 <?php
 7cf37a52996b7bb797ae5b45edb97962c6c9f860
-namespace App\Actions\Fortify;queenjumaoas-ares
+namespaceApp\Actions\Fortify;queenjumaoas-ares
 
 useApp\Concerns\PasswordValidationRules;
 useApp\Concerns\ProfileValidationRules;
@@ -24,7 +24,7 @@ classCreateNewUser implements CreatesNewUsers
             'password' => $this->passwordRules(),
         ])->validate();
 
-        return User::create([
+        returnUser::create([
             'name' => $input['name'],
             'email' => $input['email'],
             'password' => $input['password'],
